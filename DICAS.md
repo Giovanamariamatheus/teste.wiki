@@ -6,7 +6,7 @@ Abaixo você pode visualizar cuidados iniciais para manter sua pele saudável:
 **Passo 1:**  Lave sua pele com um sabonete de acordo com as suas necessidades, por exemplo, caso você tenha a pele seca ou oleosa, procure um produto para o seu tipo de pele.
 
 **Passo 2:**  Após lavar, procure um tônico facial, para eliminar totalmente todas as sujeiras que possam estar na sua pele.
-****Passo 3: **** Agora, passe um sérum antioxidante, para que nada prejudicial fique sobre a pele.
+**Passo 3: ** Agora, passe um sérum antioxidante, para que nada prejudicial fique sobre a pele.
 
 **Passo 4:**  Depois, utilize um creme para região do olhos, caso julgue necessário.
 
